@@ -1,0 +1,26 @@
+{
+  "name": "shifacare-ai-booking",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "embed-schema": "node scripts/embed-schema.js",
+    "predev": "node scripts/embed-schema.js",
+    "dev": "next dev",
+    "prebuild": "node scripts/embed-schema.js",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.25",
+    "openai": "^4.67.0",
+    "pg": "^8.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13"
+  },
+  "engines": { "node": ">=18.17" }
+}

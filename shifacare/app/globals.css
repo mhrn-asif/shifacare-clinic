@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body { height: 100%; }
+body { @apply bg-pine-50 font-sans text-ink antialiased; }
+:focus-visible { outline: 2px solid #1f6a5c; outline-offset: 2px; }
+
+/* Appointment-slip confirmation card: notches on the perforation line */
+.slip { position: relative; }
+.slip::before, .slip::after {
+  content: ''; position: absolute; top: var(--perf, 58%); width: 16px; height: 16px; border-radius: 9999px;
+  background: #fff; border: 1px solid #d6eae3; transform: translateY(-50%);
+}
+.slip::before { left: -9px; clip-path: inset(0 0 0 50%); }
+.slip::after  { right: -9px; clip-path: inset(0 50% 0 0); }
+
+.dots span { animation: blink 1.2s infinite both; }
+.dots span:nth-child(2) { animation-delay: .2s; }
+.dots span:nth-child(3) { animation-delay: .4s; }
+@keyframes blink { 0%, 80%, 100% { opacity: .2 } 40% { opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { .dots span { animation: none; opacity: .6; } }
