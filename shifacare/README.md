@@ -5,17 +5,16 @@ An AI-powered clinic appointment booking, rescheduling, and reception management
 ---
 
 ## 🔗 Important Links
-- **Live Deployed App:** https://vercel.app
-- **Demo Video (Google Drive):** [Paste Google Drive Link Here]
-- **GitHub Repository:** [Paste GitHub Repository URL Here]
+- **Live Deployed App:** https://shifacare-clinic-zeta.vercel.app/
+- **Demo Video (Google Drive):** https://drive.google.com/file/d/1wUycNYMWtJZgWssb7DvNS2oCRESkIVhr/view?usp=sharing
 
 ---
 
 ## 👥 Team Details
 - **Team Name:** Zenith
 - **Team Members:**
-  - Mehreen Asif
-  - Muhammad Ishaque
+  - Mehreen Asif _ FA24-BEE-034
+  - Muhammad Ishaque _ FA24-BEE-049
 
 ---
 
