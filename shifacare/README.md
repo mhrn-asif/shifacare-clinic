@@ -12,12 +12,10 @@ An AI-powered clinic appointment booking, rescheduling, and reception management
 ---
 
 ## 👥 Team Details
-- **Team Name:** [Your Team Name]
+- **Team Name:** Zenith
 - **Team Members:**
-  - [Member 1 Name]
-  - [Member 2 Name]
-  - [Member 3 Name]
-  - [Member 4 Name]
+  - Mehreen Asif
+  - Muhammad Ishaque
 
 ---
 
